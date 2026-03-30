@@ -107,7 +107,7 @@ docscan-cv/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/docscan-cv.git
+   git clone https://github.com/SID-sai/docscan-cv.git
    cd docscan-cv
    ```
 
